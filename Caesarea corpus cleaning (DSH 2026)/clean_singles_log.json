@@ -1,0 +1,35 @@
+{
+ "iAph": {
+  "inscriptions": 1007,
+  "caps_words_removed": 7913,
+  "left_empty_and_dropped": 259
+ },
+ "Caesarea": {
+  "inscriptions": 479,
+  "caps_words_removed": 176,
+  "left_empty_and_dropped": 8
+ },
+ "Constantinopolis": {
+  "inscriptions": 95,
+  "caps_words_removed": 9,
+  "left_empty_and_dropped": 2
+ },
+ "Corinthia": {
+  "inscriptions": 319,
+  "caps_words_removed": 89,
+  "left_empty_and_dropped": 12
+ },
+ "Edessa": {
+  "inscriptions": 87,
+  "caps_words_removed": 19
+ },
+ "SIRAR": {
+  "inscriptions": 100,
+  "caps_words_removed": 63
+ },
+ "Thesaleonica": {
+  "inscriptions": 428,
+  "caps_words_removed": 233,
+  "left_empty_and_dropped": 5
+ }
+}

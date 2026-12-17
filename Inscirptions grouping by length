@@ -402,7 +402,7 @@ manage_processed_files <- function(result, source_folder, threshold = 100) {
       group_filename <- create_group_filename(group$texts)
       
       # חיבור הטקסטים ישירות - בלי שום הפרדה או הערות
-      combined_text <- paste(sapply(group$texts, function(t) t$content), collapse = "")
+      combined_text <- paste(sapply(group$texts, function(t) t$content), collapse = " ")
       
       # שמירת הקובץ המאוחד
       output_file <- file.path(grouped_folder, paste0(group_filename, ".txt"))

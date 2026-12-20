@@ -1,3 +1,7 @@
+# NOTE: This small script only removes digits and English letters from a text file.
+# The full corpus-cleaning code used for the Caesarea article (DSH 2026), including the grouping fix, is in the folder "Caesarea corpus cleaning (DSH 2026)" of this repository.
+# --
+
 # Load required libraries
 library(stringr)
 library(rstudioapi)
